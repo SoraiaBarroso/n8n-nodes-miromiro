@@ -66,7 +66,7 @@ Built with the n8n node CLI and tested on n8n 1.123. Uses no runtime dependencie
 
 **Rebuild a section in Shopify:** same, with **Output** set to *Shopify Section (Liquid)*. The `code` field is the complete `.liquid` file. Upload it to your theme with Shopify's Admin API (`PUT /themes/{id}/assets.json`, key `sections/<name>.liquid`), then add the section from the theme editor.
 
-Both arrive as one styled block with responsive and hover styles included, edited as code rather than as native widgets. The text and images belong to the site they came from: replace them with your own unless it is your site.
+The Elementor template is native containers and Heading, Text Editor, Button and Image widgets with tablet and mobile values, edited in the Elementor panel. The Shopify section is one styled block with responsive and hover styles included, edited as code. The text and images belong to the site they came from: replace them with your own unless it is your site.
 
 **Pick the right section:** every Extract Code result lists the page's other sections in `sections`, each with a ready `selector`. Pass one under *Additional Options > Selector* to extract it.
 
